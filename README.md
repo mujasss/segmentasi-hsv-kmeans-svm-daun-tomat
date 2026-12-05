@@ -39,15 +39,6 @@ ini, tetapi Thresholding HSV jauh lebih efisien secara komputasi.
 - Berisi 11.000 citra daun tomat dalam 10 kelas. Penelitian ini hanya memakai
   2 kelas: `Tomato___Early_blight` dan `Tomato___Late_blight`.
 - Format RGB 256 × 256 piksel.
-- Setelah pembersihan (5 citra latih dihapus): 2.195 citra.
-
-| Subset | Early Blight | Late Blight | Total |
-|---|---|---|---|
-| Latih (folder `train`) | 999 | 996 | 1.995 |
-| Uji (folder `val`) | 100 | 100 | 200 |
-
-Dataset **tidak diunggah** ke repository ini karena ukurannya besar. Unduh dari
-link Kaggle di atas.
 
 ## Fitur
 | Kelompok | Jumlah | Keterangan |
@@ -117,7 +108,6 @@ RAM 7,4 GB, tanpa GPU.
 - Fitri Afrianti
 - Muja Adila Setiawan
 - Yasrin
-- Nur Azizah Eka Budiarti
 
 ## Dosen Pengampu
 - Nur Azizah Eka Budiarti, S.Kom., M.Kom.
