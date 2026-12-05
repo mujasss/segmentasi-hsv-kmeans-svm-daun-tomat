@@ -1,4 +1,4 @@
-**Pengaruh Segmentasi Thresholding HSV dan K-Means terhadap Klasifikasi Penyakit Daun Tomat Menggunakan SVM**
+## **Pengaruh Segmentasi Thresholding HSV dan K-Means terhadap Klasifikasi Penyakit Daun Tomat Menggunakan SVM**
 **Deskripsi**
 Penelitian ini membandingkan pengaruh segmentasi **Thresholding HSV** dan
 K-Means** terhadap klasifikasi **Early Blight** dan **Late Blight** pada daun
