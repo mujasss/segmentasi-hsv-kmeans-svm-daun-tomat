@@ -4,14 +4,12 @@ Penelitian ini membandingkan pengaruh segmentasi **Thresholding HSV** dan
 K-Means** terhadap klasifikasi **Early Blight** dan **Late Blight** pada daun
 tomat menggunakan **Support Vector Machine (SVM) kernel RBF**. Tiga skenario
 diuji dengan pra-pemrosesan, ekstraksi fitur, dan skema evaluasi yang sama:
-
 1. Tanpa segmentasi lesi (B0), 26 fitur
 2. Thresholding HSV (E1), 27 fitur
 3. K-Means pada kanal a dan b ruang warna Lab** (E2), 27 fitur
 Naskah artikel disusun untuk Jurnal Ilmiah BETRIK. Proyek ini merupakan tugas
 UAS mata kuliah Pengolahan Citra Digital, Program Studi Teknik Komputer,
 Fakultas Teknik, Universitas Negeri Makassar.
-
 **Hasil Utama (data uji 200 citra)**
 | Skenario | Akurasi | F1 makro | ROC-AUC |
 |---|---|---|---|
@@ -27,17 +25,14 @@ Fakultas Teknik, Universitas Negeri Makassar.
   bervariasi antar-run tergantung beban perangkat.
 - Uji McNemar eksak: tidak ada perbedaan signifikan antarskenario
   (p = 1,000; 0,167; 0,210)
-
 Kesimpulan: segmentasi lesi belum terbukti meningkatkan akurasi pada dataset
 ini, tetapi Thresholding HSV jauh lebih efisien secara komputasi.
-
-** Dataset**
+**Dataset**
 - Sumber: PlantVillage melalui Kaggle, dataset *Tomato Leaf Disease* oleh
   kaustubhb999: https://www.kaggle.com/datasets/kaustubhb999/tomatoleaf
 - Berisi 11.000 citra daun tomat dalam 10 kelas. Penelitian ini hanya memakai
   2 kelas: `Tomato___Early_blight` dan `Tomato___Late_blight`.
 - Format RGB 256 × 256 piksel.
-
 **Fitur**
 | Kelompok | Jumlah | Keterangan |
 |---|---|---|
@@ -56,7 +51,6 @@ ini, tetapi Thresholding HSV jauh lebih efisien secara komputasi.
 │   └── val/{Tomato___Early_blight, Tomato___Late_blight}/
 └── hasil/                            # dibuat otomatis oleh notebook (keluaran)
 ```
-
 **Cara Menjalankan**
 1. Clone repository:
    ```
@@ -84,7 +78,6 @@ Catatan:
   sehingga jalannya berikutnya lebih cepat.
 - Untuk uji cepat, ubah `SUBSAMPLE = None` menjadi misalnya `SUBSAMPLE = 100`
   pada sel konfigurasi.
-
 **Keluaran Notebook (folder `hasil/`)**
 - `ringkasan_pembersihan.csv`: ringkasan audit dan pembersihan data
 - `e1_grid_search.csv`: hasil grid search 27 kombinasi Thresholding HSV
@@ -97,19 +90,15 @@ Catatan:
 - `prediksi_uji.npz`: prediksi pada data uji
 - `hist_hue.png`, `grafik_pilih_K.png`, `gambar4_contoh_segmentasi.png`,
   `cek_visual_segmentasi.png`: gambar
-
 **Lingkungan Eksperimen**
 Python 3.11.8, Jupyter Notebook, Windows 10, prosesor AMD64 (8 core logis),
 RAM 7,4 GB, tanpa GPU.
-
 **Anggota Kelompok**
 - Fitri Afrianti
 - Muja Adila Setiawan
 - Yasrin
-
 **Dosen Pengampu**
 - Nur Azizah Eka Budiarti, S.Kom., M.Kom.
 - Muhammad Fadhulullah Kh.TQ, S.Si., M.C.S.(AI)
-
 **Sitasi dan Lisensi**
 Dataset: PlantVillage. Gunakan sesuai ketentuan lisensi dataset asli di Kaggle.
