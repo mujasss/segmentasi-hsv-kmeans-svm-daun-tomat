@@ -1,5 +1,5 @@
-# Pengaruh Segmentasi Thresholding HSV dan K-Means terhadap Klasifikasi Penyakit Daun Tomat Menggunakan SVM
-# Deskripsi
+**Pengaruh Segmentasi Thresholding HSV dan K-Means terhadap Klasifikasi Penyakit Daun Tomat Menggunakan SVM**
+**Deskripsi**
 Penelitian ini membandingkan pengaruh segmentasi **Thresholding HSV** dan
 K-Means** terhadap klasifikasi **Early Blight** dan **Late Blight** pada daun
 tomat menggunakan **Support Vector Machine (SVM) kernel RBF**. Tiga skenario
@@ -12,7 +12,7 @@ Naskah artikel disusun untuk Jurnal Ilmiah BETRIK. Proyek ini merupakan tugas
 UAS mata kuliah Pengolahan Citra Digital, Program Studi Teknik Komputer,
 Fakultas Teknik, Universitas Negeri Makassar.
 
-# Hasil Utama (data uji 200 citra)
+**Hasil Utama (data uji 200 citra)**
 | Skenario | Akurasi | F1 makro | ROC-AUC |
 |---|---|---|---|
 | Tanpa segmentasi | 0,910 | 0,9097 | 0,9590 |
@@ -31,21 +31,21 @@ Fakultas Teknik, Universitas Negeri Makassar.
 Kesimpulan: segmentasi lesi belum terbukti meningkatkan akurasi pada dataset
 ini, tetapi Thresholding HSV jauh lebih efisien secara komputasi.
 
-# Dataset
+** Dataset**
 - Sumber: PlantVillage melalui Kaggle, dataset *Tomato Leaf Disease* oleh
   kaustubhb999: https://www.kaggle.com/datasets/kaustubhb999/tomatoleaf
 - Berisi 11.000 citra daun tomat dalam 10 kelas. Penelitian ini hanya memakai
   2 kelas: `Tomato___Early_blight` dan `Tomato___Late_blight`.
 - Format RGB 256 × 256 piksel.
 
-# Fitur
+**Fitur**
 | Kelompok | Jumlah | Keterangan |
 |---|---|---|
 | Warna HSV | 6 | rata-rata dan simpangan baku kanal H, S, V |
 | Tekstur GLCM | 20 | contrast, dissimilarity, homogeneity, energy, correlation pada 0°, 45°, 90°, 135° (jarak 1 piksel, 32 level abu-abu) |
 | Rasio area lesi | 1 | luas lesi / luas daun (tidak dipakai pada skenario tanpa segmentasi) |
 
-# Struktur Repository
+**Struktur Repository**
 ```
 ├── eksperimen_segmentasi_svm.ipynb   # notebook eksperimen
 ├── requirements.txt                  # daftar library
@@ -57,7 +57,7 @@ ini, tetapi Thresholding HSV jauh lebih efisien secara komputasi.
 └── hasil/                            # dibuat otomatis oleh notebook (keluaran)
 ```
 
-# Cara Menjalankan
+**Cara Menjalankan**
 1. Clone repository:
    ```
    git clone https://github.com/mujasss/segmentasi-hsv-kmeans-svm-daun-tomat.git
@@ -85,7 +85,7 @@ Catatan:
 - Untuk uji cepat, ubah `SUBSAMPLE = None` menjadi misalnya `SUBSAMPLE = 100`
   pada sel konfigurasi.
 
-# Keluaran Notebook (folder `hasil/`)
+**Keluaran Notebook (folder `hasil/`)**
 - `ringkasan_pembersihan.csv`: ringkasan audit dan pembersihan data
 - `e1_grid_search.csv`: hasil grid search 27 kombinasi Thresholding HSV
 - `e2_pilih_K.csv`: hasil pemilihan K = 1 sampai 10
@@ -98,18 +98,18 @@ Catatan:
 - `hist_hue.png`, `grafik_pilih_K.png`, `gambar4_contoh_segmentasi.png`,
   `cek_visual_segmentasi.png`: gambar
 
-# Lingkungan Eksperimen
+**Lingkungan Eksperimen**
 Python 3.11.8, Jupyter Notebook, Windows 10, prosesor AMD64 (8 core logis),
 RAM 7,4 GB, tanpa GPU.
 
-# Anggota Kelompok
+**Anggota Kelompok**
 - Fitri Afrianti
 - Muja Adila Setiawan
 - Yasrin
 
-# Dosen Pengampu
+**Dosen Pengampu**
 - Nur Azizah Eka Budiarti, S.Kom., M.Kom.
 - Muhammad Fadhulullah Kh.TQ, S.Si., M.C.S.(AI)
 
-# Sitasi dan Lisensi
+**Sitasi dan Lisensi**
 Dataset: PlantVillage. Gunakan sesuai ketentuan lisensi dataset asli di Kaggle.
